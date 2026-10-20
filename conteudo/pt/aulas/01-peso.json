@@ -94,14 +94,14 @@
     {
      "titulo": "Sem gerador",
      "texto": [
-      "As duas skills do INEMA (aula 3) têm um caminho só com código: formas, luz e texto animados pela rolagem, sem gerar vídeo. Zero crédito.",
+      "As duas skills do INEMA (aulas 3 e 6) têm um caminho só com código: formas, luz e texto animados pela rolagem, sem gerar vídeo. Zero crédito.",
       "Este curso inteiro roda assim: os clipes de ensaio saem de uma foto com ffmpeg."
      ]
     },
     {
      "titulo": "Com gerador",
      "texto": [
-      "Clipes do seu gerador viram quadros. Quanto custa depende do gerador: o piloto do site-movimento gastou 300 créditos de Kling em 720p (README do projeto, 18/10/2026).",
+      "Clipes do seu gerador viram quadros. Quanto custa depende do gerador: o piloto do site-movimento gastou 300 créditos de Kling 3.0 (kling-video-v3_0) em 720p (README do projeto, 18/10/2026).",
       "Qual gerador e qual versão: curso 1 da formação."
      ]
     }
@@ -110,7 +110,7 @@
   {
    "tipo": "codigo",
    "titulo": "Instalar o kit",
-   "sub": "O kit fica dentro do repositório deste curso. Clone uma vez e instale; ele usa Node 20+, ffmpeg e o Chromium do Playwright.",
+   "sub": "O kit fica dentro do repositório deste curso. Clone uma vez e instale; ele usa Node 20.10+, ffmpeg e o Chromium do Playwright.",
    "blocos": [
     {
      "rot": "Uma vez · clonar o curso",
@@ -163,6 +163,11 @@
      "rot": "Terminal · peso com orçamento de 6 MB",
      "icone": "terminal",
      "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\npython3 \"$K/scripts/peso.py\" \"$K/site\" --orcamento 6 --inicial 0.5; echo \"saída: $?\""
+    },
+    {
+     "rot": "Terminal · erro comum: orçamento de 2 MB",
+     "icone": "terminal",
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\npython3 \"$K/scripts/peso.py\" \"$K/site\" --orcamento 2 | tail -1; echo \"saída: ${PIPESTATUS[0]}\""
     }
    ],
    "saida": {
@@ -170,7 +175,7 @@
     "abas": [
      {
       "rot": "Saída capturada (19/10/2026)",
-      "html": "<pre>PESO: quadros-v 3,49 · quadros 1,50 · js 0,02 · html/css 0,01 (MB)\ncomputador: tudo 1,54 MB · primeira pintura 0,05 MB · rascunho (1 em 8) 0,22 MB\ncelular: tudo 3,52 MB · primeira pintura 0,06 MB · rascunho (1 em 8) 0,47 MB\nprimeira pintura 0,06 MB · teto 0,5 MB: DENTRO\nvisitante mais pesado 3,52 MB · orçamento 6,0 MB: DENTRO do orçamento\nsaída: 0</pre><p>Primeira pintura é o que chega antes do primeiro quadro aparecer. O celular pesa mais que o computador aqui: a aula 7 corrige.</p>"
+      "html": "<pre>PESO: quadros-v 3,49 · quadros 1,50 · js 0,02 · html/css 0,01 (MB)\ncomputador: tudo 1,54 MB · primeira pintura 0,05 MB · rascunho (1 em 8) 0,22 MB\ncelular: tudo 3,52 MB · primeira pintura 0,06 MB · rascunho (1 em 8) 0,47 MB\nprimeira pintura 0,06 MB · teto 0,5 MB: DENTRO\nvisitante mais pesado 3,52 MB · orçamento 6,0 MB: DENTRO do orçamento\nsaída: 0</pre><p>Primeira pintura é um teto do que chega antes do primeiro quadro: conta todo arquivo da pasta que não é quadro. O celular pesa mais que o computador aqui: a aula 7 corrige.</p>"
      },
      {
       "rot": "Erro comum: orçamento estourado",
@@ -225,9 +230,9 @@
      "ref": "diagrama"
     },
     {
-     "p": "O peso.py diz \"computador 1,53 MB · celular 3,52 MB\". Qual número vai para o orçamento?",
+     "p": "O peso.py diz \"computador 1,54 MB · celular 3,52 MB\". Qual número vai para o orçamento?",
      "opcoes": [
-      "A soma dos dois, 5,05 MB.",
+      "A soma dos dois, 5,06 MB.",
       "O do computador, que é o visitante mais comum.",
       "O do visitante mais pesado, 3,52 MB.",
       "A média, 2,5 MB."

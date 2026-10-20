@@ -86,6 +86,11 @@
      "rot": "Trecho · kit/site/site.css",
      "icone": "arquivo",
      "conteudo": "html.parado .filme { height: auto; }\nhtml.parado .palco { position: relative; height: auto; padding: 62vh 0 48px; background-size: 100% 60vh; background-position: top center; }\nhtml.parado #tela { height: 60vh; bottom: auto; }\nhtml.parado .batida { position: static; opacity: 1 !important; transform: none !important; max-width: 680px; padding: 24px clamp(16px, 6vw, 80px) 0; }"
+    },
+    {
+     "rot": "Terminal · erro comum: ignorar reduzir movimento",
+     "icone": "terminal",
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a7; mkdir -p \"$E\"\nnode \"$K/scripts/servir.mjs\" \"$K/site\" > \"$E/url.txt\" & S=$!\nuntil U=$(cat \"$E/url.txt\") && [ -n \"$U\" ] && curl -s -o /dev/null \"$U\"; do sleep 0.3; done\nnode \"$K/scripts/verificar.mjs\" \"${U}erro-sem-reduzir.html\" --reduzir | tail -1; echo \"saída: ${PIPESTATUS[0]}\"\nkill $S"
     }
    ],
    "saida": {
@@ -167,7 +172,7 @@
      "id": "e2",
      "titulo": "E2 · O erro",
      "min": "5 min",
-     "texto": "Rode o verificador com --reduzir em erro-sem-reduzir.html (aba \"Erro comum\"). No navegador do computador, ligue \"reduzir movimento\" do sistema e abra a página do kit e a cópia com erro.",
+     "texto": "Rode o verificador com --reduzir em erro-sem-reduzir.html (bloco \"erro comum: ignorar reduzir movimento\"). No navegador do computador, ligue \"reduzir movimento\" do sistema e abra a página do kit e a cópia com erro.",
      "pronto": "<code>FALHA: com reduzir movimento o filme ainda anda</code> e <code>saída: 1</code>."
     },
     {

@@ -53,7 +53,7 @@
      "titulo": "Rolagem",
      "sub": "contrato",
      "saida": "Página que passa no verificador nos três pontos.",
-     "passo": "Os quadros no motor do kit, com o contrato ?jump e __ready. Se pediu a página à skill, o mesmo verificador confere."
+     "passo": "Os quadros no motor do kit, com o contrato ?jump e __ready. Se pediu a página à skill a partir de kit/site, o mesmo verificador confere."
     },
     {
      "aula": "fundo-vivo",

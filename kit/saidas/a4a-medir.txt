@@ -3,3 +3,4 @@ parado 0 · rolando 30 · fora da tela 0 · reduzir 1 · DPR 1,5 (tela com densi
 OK: parado 0 · rolando 30 · fora da tela 0 · reduzir 1 · DPR 1,5
 saída: 0
 PESO: js 2,12 · html/css 0,00 (MB)
+three.js com gzip -9: 415205 bytes

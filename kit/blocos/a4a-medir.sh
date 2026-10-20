@@ -5,3 +5,4 @@ until U=$(cat "$E/url.txt") && [ -n "$U" ] && curl -s -o /dev/null "$U"; do slee
 node "$K/scripts/three-medir.mjs" "$U"; echo "saída: $?"
 kill $S
 python3 "$K/scripts/peso.py" "$K/site-three" | head -1
+echo "three.js com gzip -9: $(cat "$K"/site-three/vendor/*.js | gzip -9 | wc -c) bytes"

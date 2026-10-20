@@ -92,6 +92,11 @@
      "rot": "Trecho · kit/site/site.js",
      "icone": "arquivo",
      "conteudo": "    filme = MotionEngine.Scrub({\n      canvas: document.getElementById('tela'), driver: secao, count: m.count, fps: m.fps || 24, dpr: 1,\n      maxCrop: VERT ? 0.8 : 0.22, bg: '#0c0c10',\n      frozen: parado,\n      src: function (i) { return m.dir + '/f_' + String(i + 1).padStart(4, '0') + '.jpg'; },"
+    },
+    {
+     "rot": "Terminal · erro comum: página sem o contrato",
+     "icone": "terminal",
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a3\nnode \"$K/scripts/servir.mjs\" \"$K/site\" > \"$E/url.txt\" & S=$!\nuntil U=$(cat \"$E/url.txt\") && [ -n \"$U\" ] && curl -s -o /dev/null \"$U\"; do sleep 0.3; done\nnode \"$K/scripts/verificar.mjs\" \"${U}erro-sem-contrato.html\"; echo \"saída: $?\"\nkill $S"
     }
    ],
    "saida": {
@@ -139,7 +144,7 @@
   {
    "tipo": "codigo",
    "titulo": "A skill scroll-film-studio",
-   "sub": "Skill do INEMA para Codex e Claude Code: entrevista, conceitos, direção de arte, página e portões. Duas pistas: Lane A só código (sem custo) e Lane B com filme do seu gerador.",
+   "sub": "Skill do INEMA para Codex e Claude Code: entrevista, conceitos, direção de arte, página e portões. Duas pistas: Lane A só código (sem custo) e Lane B com filme do seu gerador. O verificar.mjs do kit lê os ganchos do kit (seção [data-filme], canvas #tela, window.__filme e window.__filmeInfo) além do contrato; por isso o prompt manda a skill partir de kit/site. Página feita do zero pela skill confere com o verify.js dela.",
    "blocos": [
     {
      "rot": "Terminal · baixar a skill e ver o que ela traz",
@@ -149,12 +154,12 @@
     {
      "rot": "Uma vez · instalar no seu agente",
      "icone": "robo",
-     "conteudo": "git clone https://github.com/inematds/scroll-film-studio ~/projetos/scroll-film-studio\nmkdir -p ~/.claude/skills ~/.codex/skills\nln -s ~/projetos/scroll-film-studio/skills/scroll-film-studio ~/.claude/skills/scroll-film-studio\nln -s ~/projetos/scroll-film-studio/skills/scroll-film-studio ~/.codex/skills/scroll-film-studio"
+     "conteudo": "git clone https://github.com/inematds/scroll-film-studio ~/projetos/scroll-film-studio\nmkdir -p ~/.claude/skills ~/.codex/skills\nln -s ~/projetos/scroll-film-studio/skills/scroll-film-studio ~/.claude/skills/scroll-film-studio\nln -s ~/projetos/scroll-film-studio/skills/scroll-film-studio ~/.codex/skills/scroll-film-studio\n# Codex que não achar a skill em ~/.codex/skills: use ~/.agents/skills"
     },
     {
      "rot": "Prompt · pedir a página à skill (Lane A)",
      "icone": "chat",
-     "conteudo": "Use a skill scroll-film-studio na Lane A (só código, sem gerar vídeo).\nProduto: <nome e uma frase do que ele é>.\nPara quem: <quem compra>.\nO filme de abertura usa os quadros que já estão em frames/ (manifest.json com a contagem).\nTexto: só o que está neste arquivo: <caminho do seu texto>. Não invente número nem depoimento.\nRegras fixas: página estática, sem build; contrato ?jump=<y> e window.__ready; reduzir movimento para o filme.\nPronto quando: node ~/projetos/formacao-cinema-ia-sites-v72/kit/scripts/verificar.mjs <url> responde OK: 3 de 3 posições."
+     "conteudo": "Use a skill scroll-film-studio na Lane A (só código, sem gerar vídeo).\nProduto: <nome e uma frase do que ele é>.\nPara quem: <quem compra>.\nO filme de abertura usa os quadros que já estão em frames/ (manifest.json com a contagem).\nTexto: só o que está neste arquivo: <caminho do seu texto>. Não invente número nem depoimento.\nRegras fixas: página estática, sem build; parta de kit/site (motor-rolagem.js e site.js) e mude só o visual e o texto, mantendo a seção [data-filme], o canvas #tela, window.__filme, window.__filmeInfo, o contrato ?jump=<y> + window.__ready e o modo parado com reduzir movimento.\nPronto quando: node ~/projetos/formacao-cinema-ia-sites-v72/kit/scripts/verificar.mjs <url> responde OK: 3 de 3 posições."
     }
    ],
    "saida": {
@@ -204,7 +209,7 @@
      "id": "e2",
      "titulo": "E2 · Sem contrato",
      "min": "5 min",
-     "texto": "Rode o verificador contra <code>erro-sem-contrato.html</code> (o bloco da aba \"Erro comum\") e depois abra <code>kit/site/site.js</code> e ache a linha que chama <code>MotionEngine.ready</code>.",
+     "texto": "Rode o verificador contra <code>erro-sem-contrato.html</code> (bloco \"erro comum: página sem o contrato\") e depois abra <code>kit/site/site.js</code> e ache a linha que chama <code>MotionEngine.ready</code>.",
      "pronto": "<code>FALHA: a página não marcou window.__ready em 15 s</code> com <code>saída: 1</code>."
     },
     {
