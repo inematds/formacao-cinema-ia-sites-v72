@@ -128,7 +128,7 @@
     "abas": [
      {
       "rot": "Captured output (10/19/2026)",
-      "html": "<pre>(provisório: capturado depois da publicação)</pre><p>This is the kit page published along with the course. Run the same block with your page's URL, which usually ends up at https://[seu-usuario].github.io/[nome-do-repo]/ a few minutes after the push.</p>"
+      "html": "<pre>200\nChromium 156.0.8078.4 (Playwright 1.64.0) · 1366×768\nquadros: 144 (frames/)\nrolagem 0% → quadro 0 · tela pintada\nrolagem 50% → quadro 72 · tela pintada\nrolagem 100% → quadro 143 · tela pintada\ntransbordo horizontal: não\nOK: 3 de 3 posições\nsaída: 0</pre><p>This is the kit page published along with the course. Run the same block with your page's URL, which usually ends up at https://[seu-usuario].github.io/[nome-do-repo]/ a few minutes after the push.</p>"
      }
     ]
    }

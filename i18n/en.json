@@ -943,7 +943,6 @@
  "A sua página, do modelo ao ar.": "Your page, from the template to live.",
  "E1 · Portão no ensaio": "E1 · Gate on the rehearsal",
  "Rode \"montar a página e passar no portão\".": "Run \"build the page and pass the gate\".",
- "<pre>(provisório: capturado depois da publicação)</pre><p>Esta é a página do kit publicada junto com o curso. Rode o mesmo bloco com a URL da sua página, que costuma ficar em https://[seu-usuario].github.io/[nome-do-repo]/ alguns minutos depois do push.</p>": "<pre>(provisório: capturado depois da publicação)</pre><p>This is the kit page published along with the course. Run the same block with your page's URL, which usually ends up at https://[seu-usuario].github.io/[nome-do-repo]/ a few minutes after the push.</p>",
  "<code>PORTÃO: 4/4 OK</code> e <code>saída: 0</code>.": "<code>PORTÃO: 4/4 OK</code> and <code>saída: 0</code>.",
  "E2 · A sua página": "E2 · Your page",
  "60 min": "60 min",
@@ -1006,5 +1005,6 @@
  "Curso 2 · Produção: do roteiro ao filme pronto": "Course 2 · Production: from script to finished film",
  "Curso 3 · Motion por código com agente": "Course 3 · Motion by code with an agent",
  "Curso 4 · A fábrica de vídeo com agentes": "Course 4 · The video factory with agents",
- "Curso 5 · Sites cinematográficos (este curso)": "Course 5 · Cinematic sites (this course)"
+ "Curso 5 · Sites cinematográficos (este curso)": "Course 5 · Cinematic sites (this course)",
+ "<pre>200\nChromium 156.0.8078.4 (Playwright 1.64.0) · 1366×768\nquadros: 144 (frames/)\nrolagem 0% → quadro 0 · tela pintada\nrolagem 50% → quadro 72 · tela pintada\nrolagem 100% → quadro 143 · tela pintada\ntransbordo horizontal: não\nOK: 3 de 3 posições\nsaída: 0</pre><p>Esta é a página do kit publicada junto com o curso. Rode o mesmo bloco com a URL da sua página, que costuma ficar em https://[seu-usuario].github.io/[nome-do-repo]/ alguns minutos depois do push.</p>": "<pre>200\nChromium 156.0.8078.4 (Playwright 1.64.0) · 1366×768\nquadros: 144 (frames/)\nrolagem 0% → quadro 0 · tela pintada\nrolagem 50% → quadro 72 · tela pintada\nrolagem 100% → quadro 143 · tela pintada\ntransbordo horizontal: não\nOK: 3 de 3 posições\nsaída: 0</pre><p>This is the kit page published along with the course. Run the same block with your page's URL, which usually ends up at https://[seu-usuario].github.io/[nome-do-repo]/ a few minutes after the push.</p>"
 }

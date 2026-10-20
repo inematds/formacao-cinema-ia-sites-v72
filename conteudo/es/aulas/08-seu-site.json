@@ -128,7 +128,7 @@
     "abas": [
      {
       "rot": "Salida capturada (19/10/2026)",
-      "html": "<pre>(provisório: capturado depois da publicação)</pre><p>Esta é a página do kit publicada junto com o curso. Rode o mesmo bloco com a URL da sua página, que costuma ficar em https://[seu-usuario].github.io/[nome-do-repo]/ alguns minutos depois do push.</p>"
+      "html": "<pre>200\nChromium 156.0.8078.4 (Playwright 1.64.0) · 1366×768\nquadros: 144 (frames/)\nrolagem 0% → quadro 0 · tela pintada\nrolagem 50% → quadro 72 · tela pintada\nrolagem 100% → quadro 143 · tela pintada\ntransbordo horizontal: não\nOK: 3 de 3 posições\nsaída: 0</pre><p>Esta es la página del kit publicada junto con el curso. Ejecuta el mismo bloque con la URL de tu página en GitHub Pages (tu usuario y el nombre del repositorio), unos minutos después del push.</p>"
      }
     ]
    }
