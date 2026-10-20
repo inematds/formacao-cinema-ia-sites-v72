@@ -1,333 +1,333 @@
 {
-  "slug": "seu-site",
-  "num": 8,
-  "menu": "Seu site",
-  "titulo": "Seu site: uma página de produto com rolagem cinematográfica publicada",
-  "titulo_curto": "Seu site publicado",
-  "minutos": 20,
-  "lead": "Hora de juntar tudo numa página sua. Você parte do modelo do kit, troca a foto e os textos pelos do seu produto, refaz os dois filmes, passa no portão de quatro conferências e publica no GitHub Pages. O mesmo verificador que rodou na sua máquina roda contra a URL pública: é ele que diz que está no ar.",
-  "objetivo": "montar a sua página a partir do modelo do kit, passar no portão 4 de 4 e publicar no GitHub Pages.",
-  "competencias": [
-    "montar-pagina-de-produto",
-    "passar-no-portao",
-    "publicar-e-verificar"
-  ],
-  "aprende": [
+ "slug": "seu-site",
+ "num": 8,
+ "menu": "Tu sitio",
+ "titulo": "Tu sitio: una página de producto con scroll cinematográfico publicada",
+ "titulo_curto": "Tu sitio publicado",
+ "minutos": 20,
+ "lead": "Es hora de juntar todo en una página tuya. Partes de la plantilla del kit, cambias la foto y los textos por los de tu producto, rehaces las dos películas, pasas la puerta de control de cuatro verificaciones y publicas en GitHub Pages. El mismo verificador que corrió en tu máquina corre contra la URL pública: es él quien dice que está en línea.",
+ "objetivo": "armar tu página a partir de la plantilla del kit, pasar la puerta de control 4 de 4 y publicar en GitHub Pages.",
+ "competencias": [
+  "montar-pagina-de-produto",
+  "passar-no-portao",
+  "publicar-e-verificar"
+ ],
+ "aprende": [
+  {
+   "icone": "pasta",
+   "t": "La plantilla del kit como punto de partida, con tu foto y tu texto"
+  },
+  {
+   "icone": "portao",
+   "t": "La puerta de control 4/4: peso, computador, celular y reducir movimiento"
+  },
+  {
+   "icone": "nuvem",
+   "t": "Publicar en GitHub Pages y verificar la URL pública"
+  },
+  {
+   "icone": "calendario",
+   "t": "Tu plan con fechas y el mapa de toda la formación"
+  }
+ ],
+ "hero_alt": "Escritorio de trabajo de noche con un monitor grande mostrando una página de producto desenfocada, un celular, una tableta y una taza.",
+ "secoes": [
+  {
+   "tipo": "mapa",
+   "titulo": "El mapa de tu página",
+   "sub": "Las cuatro entregas que reúne la página. Haz clic en un nivel para ver el \"listo cuando\".",
+   "degraus": [
     {
-      "icone": "pasta",
-      "t": "O modelo do kit como ponto de partida, com a sua foto e o seu texto"
+     "aula": "quadros",
+     "icone": "pasta",
+     "quando": "Paso 1",
+     "titulo": "Cuadros",
+     "sub": "tu clip",
+     "saida": "Carpeta de cuadros revisada, horizontal y vertical.",
+     "passo": "Clip de tu producto (generador o ensayo con clipe.sh) y cuadros a la tasa nativa, revisados por conferir-quadros.py."
     },
     {
-      "icone": "portao",
-      "t": "O portão 4/4: peso, computador, celular e reduzir movimento"
+     "aula": "rolagem",
+     "icone": "seta",
+     "quando": "Paso 2",
+     "titulo": "Scroll",
+     "sub": "contrato",
+     "saida": "Página que pasa el verificador en los tres puntos.",
+     "passo": "Los cuadros en el motor del kit, con el contrato ?jump y __ready. Si le pediste la página a la skill a partir de kit/site, el mismo verificador la revisa."
     },
     {
-      "icone": "nuvem",
-      "t": "Publicar no GitHub Pages e verificar a URL pública"
+     "aula": "fundo-vivo",
+     "icone": "video",
+     "quando": "Paso 3",
+     "titulo": "Película",
+     "sub": "opcional",
+     "saida": "Película encadenada con continuidad PASSA.",
+     "passo": "Si tu película tiene más de un clip, encadénalos y ejecuta las puertas de control de site-movimento antes de montar."
     },
     {
-      "icone": "calendario",
-      "t": "Seu plano com datas e o mapa da formação inteira"
+     "aula": "celular",
+     "icone": "escudo",
+     "quando": "Paso 4",
+     "titulo": "Celular",
+     "sub": "y reducir",
+     "saida": "Vertical liviano y película quieta con reducir movimiento.",
+     "passo": "Película vertical dentro del presupuesto y la página quieta para quien pidió menos movimiento."
     }
-  ],
-  "hero_alt": "Mesa de trabalho à noite com um monitor grande mostrando uma página de produto desfocada, um celular, um tablet e uma caneca.",
-  "secoes": [
+   ],
+   "resultado": {
+    "titulo": "Al final del curso",
+    "texto": "Una página de producto tuya, con película en el scroll, publicada y verificada en la URL pública.",
+    "total": "8 clases"
+   },
+   "legenda": "Las clases 1, 4 y 5 entran cuando la página lo pida: la decisión por el peso, una escena Three.js y la película de la marca."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Del modelo a tu página, con la puerta de control",
+   "sub": "El ensayo cambia la lente de frente por la lente acostada; en el tuyo, cámbiala por la foto de tu producto y reescribe los textos del index.html.",
+   "blocos": [
     {
-      "tipo": "mapa",
-      "titulo": "O mapa da sua página",
-      "sub": "As quatro entregas que a página junta. Clique num degrau para ver o \"pronto quando\".",
-      "degraus": [
-        {
-          "aula": "quadros",
-          "icone": "pasta",
-          "quando": "Passo 1",
-          "titulo": "Quadros",
-          "sub": "seu clipe",
-          "saida": "Pasta de quadros conferida, horizontal e vertical.",
-          "passo": "Clipe do seu produto (gerador ou ensaio com clipe.sh) e quadros na taxa nativa, conferidos pelo conferir-quadros.py."
-        },
-        {
-          "aula": "rolagem",
-          "icone": "seta",
-          "quando": "Passo 2",
-          "titulo": "Rolagem",
-          "sub": "contrato",
-          "saida": "Página que passa no verificador nos três pontos.",
-          "passo": "Os quadros no motor do kit, com o contrato ?jump e __ready. Se pediu a página à skill, o mesmo verificador confere."
-        },
-        {
-          "aula": "fundo-vivo",
-          "icone": "video",
-          "quando": "Passo 3",
-          "titulo": "Filme",
-          "sub": "opcional",
-          "saida": "Filme encadeado com continuidade PASSA.",
-          "passo": "Se o seu filme tem mais de um clipe, encadeie e rode os portões do site-movimento antes de montar."
-        },
-        {
-          "aula": "celular",
-          "icone": "escudo",
-          "quando": "Passo 4",
-          "titulo": "Celular",
-          "sub": "e reduzir",
-          "saida": "Vertical leve e filme parado com reduzir movimento.",
-          "passo": "Filme vertical no orçamento e a página parada para quem pediu menos movimento."
-        }
-      ],
-      "resultado": {
-        "titulo": "Ao final do curso",
-        "texto": "Uma página de produto sua, com filme na rolagem, publicada e verificada na URL pública.",
-        "total": "8 aulas"
-      },
-      "legenda": "Aulas 1, 4 e 5 entram quando a página pedir: a decisão pelo peso, uma cena Three.js e o filme da marca."
+     "rot": "Terminal · montar la página y pasar la puerta de control",
+     "icone": "terminal",
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a8; rm -rf \"$E\"; mkdir -p \"$E\"\n# tu sitio empieza como copia del modelo; cambia la foto del producto por la tuya (aquí: la lente acostada)\ncp -r \"$K/site\" \"$E/meu-site\"; rm -f \"$E/meu-site\"/erro-*.html\nbash \"$K/scripts/clipe.sh\" \"$K/exemplos/lente2.jpg\" \"$E/h.mp4\" 6 1.0 1.3\nbash \"$K/scripts/clipe.sh\" \"$K/exemplos/lente2.jpg\" \"$E/v.mp4\" 6 1.0 1.3 1080x1920\nbash \"$K/scripts/quadros.sh\" \"$E/h.mp4\" \"$E/meu-site/frames\" 1024 6\nbash \"$K/scripts/quadros.sh\" \"$E/v.mp4\" \"$E/meu-site/frames-v\" 600 8\nbash \"$K/scripts/portao.sh\" \"$E/meu-site\"; echo \"saída: $?\""
     },
     {
-      "tipo": "codigo",
-      "titulo": "Do modelo à sua página, com o portão",
-      "sub": "O ensaio troca a lente de frente pela lente deitada; no seu, troque pela foto do seu produto e reescreva os textos do index.html.",
-      "blocos": [
-        {
-          "rot": "Terminal · montar a página e passar no portão",
-          "icone": "terminal",
-          "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a8; rm -rf \"$E\"; mkdir -p \"$E\"\n# o seu site começa como cópia do modelo; troque a foto do produto pela sua (aqui: a lente deitada)\ncp -r \"$K/site\" \"$E/meu-site\"; rm -f \"$E/meu-site\"/erro-*.html\nbash \"$K/scripts/clipe.sh\" \"$K/exemplos/lente2.jpg\" \"$E/h.mp4\" 6 1.0 1.3\nbash \"$K/scripts/clipe.sh\" \"$K/exemplos/lente2.jpg\" \"$E/v.mp4\" 6 1.0 1.3 1080x1920\nbash \"$K/scripts/quadros.sh\" \"$E/h.mp4\" \"$E/meu-site/frames\" 1024 6\nbash \"$K/scripts/quadros.sh\" \"$E/v.mp4\" \"$E/meu-site/frames-v\" 600 8\nbash \"$K/scripts/portao.sh\" \"$E/meu-site\"; echo \"saída: $?\""
-        },
-        {
-          "rot": "Arquivo · kit/scripts/portao.sh",
-          "icone": "arquivo",
-          "conteudo": "#!/usr/bin/env bash\n# portao.sh — o portão final da página: 4 conferências, uma por vez, sem modelo e sem serviço pago.\n#   1. peso       visitante mais pesado ≤ ORCAMENTO MB (padrão 6) e primeira pintura ≤ 0,5 MB\n#   2. computador 1366×768: rolagem em 0 %, 50 % e 100 % com o quadro certo e tela pintada\n#   3. celular    390×844 em pé: filme vertical (frames-v/), sem transbordo\n#   4. reduzir    com \"reduzir movimento\": o filme fica parado\n# Uso: bash portao.sh <pasta-do-site>          (ORCAMENTO=8 bash portao.sh … muda o teto)\nset -uo pipefail\nK=$(cd \"$(dirname \"$0\")/..\" && pwd)\nSITE=$(cd \"$1\" && pwd)\nT=$(mktemp -d); trap 'kill $S 2>/dev/null; rm -rf \"$T\"' EXIT\nnode \"$K/scripts/servir.mjs\" \"$SITE\" > \"$T/url\" & S=$!\nuntil U=$(cat \"$T/url\" 2>/dev/null) && [ -n \"$U\" ] && curl -s -o /dev/null \"$U\"; do sleep 0.3; done\nok=0\npython3 \"$K/scripts/peso.py\" \"$SITE\" --orcamento \"${ORCAMENTO:-6}\" --inicial 0.5 > \"$T/1\" && ok=$((ok+1)) && echo \"1 peso: OK\" || { echo \"1 peso: FALHA\"; grep -E \"ACIMA\" \"$T/1\"; }\nfor n in \"2 computador:\" \"3 celular:--celular\" \"4 reduzir:--reduzir\"; do\n  rot=${n%%:*}; op=${n#*:}\n  node \"$K/scripts/verificar.mjs\" \"$U\" $op > \"$T/v\" && ok=$((ok+1)) && echo \"$rot: OK\" || { echo \"$rot: FALHA\"; grep \"^FALHA\" \"$T/v\"; }\ndone\necho \"PORTÃO: $ok/4 $([ $ok -eq 4 ] && echo OK || echo FALHOU)\"\n[ $ok -eq 4 ]"
-        }
-      ],
-      "saida": {
-        "selo": "real",
-        "abas": [
-          {
-            "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>h.mp4: 6,0 s · 24 fps · 1920×1080\nv.mp4: 6,0 s · 24 fps · 1080×1920\nQUADROS: 144 · 1024×576 · 2,2 MB · 24 fps\nQUADROS: 144 · 600×1066 · 3,5 MB · 24 fps\n1 peso: OK\n2 computador: OK\n3 celular: OK\n4 reduzir: OK\nPORTÃO: 4/4 OK\nsaída: 0</pre><p>O portão roda as quatro conferências uma por vez e sai com 0 só se as quatro passarem.</p>"
-          }
-        ]
-      }
-    },
-    {
-      "tipo": "codigo",
-      "titulo": "Publicar e verificar no ar",
-      "sub": "Um repositório público com a página na raiz, GitHub Pages na branch main. Depois, o verificador contra a URL pública.",
-      "blocos": [
-        {
-          "rot": "Uma vez · publicar a pasta no GitHub Pages",
-          "icone": "git",
-          "conteudo": "cd <pasta-do-seu-site>\ngit init -b main && git add . && git commit -m \"minha página com filme na rolagem\"\ngh repo create <seu-usuario>/<nome-do-repo> --public --source . --push\ngh api -X POST repos/<seu-usuario>/<nome-do-repo>/pages -f 'source[branch]=main' -f 'source[path]=/'"
-        },
-        {
-          "rot": "Terminal · verificar uma página publicada",
-          "icone": "terminal",
-          "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://inematds.github.io/formacao-cinema-ia-sites-v72/es/kit/site/\nnode \"$K/scripts/verificar.mjs\" https://inematds.github.io/formacao-cinema-ia-sites-v72/es/kit/site/; echo \"saída: $?\""
-        }
-      ],
-      "saida": {
-        "selo": "real",
-        "abas": [
-          {
-            "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>(provisório: capturado depois da publicação)</pre><p>Esta é a página do kit publicada junto com o curso. Rode o mesmo bloco com a URL da sua página, que costuma ficar em https://[seu-usuario].github.io/[nome-do-repo]/ alguns minutos depois do push.</p>"
-          }
-        ]
-      }
-    },
-    {
-      "tipo": "pratica",
-      "titulo": "Prática",
-      "sub": "A sua página, do modelo ao ar.",
-      "exercicios": [
-        {
-          "id": "e1",
-          "titulo": "E1 · Portão no ensaio",
-          "min": "10 min",
-          "texto": "Rode \"montar a página e passar no portão\".",
-          "pronto": "<code>PORTÃO: 4/4 OK</code> e <code>saída: 0</code>."
-        },
-        {
-          "id": "e2",
-          "titulo": "E2 · A sua página",
-          "min": "60 min",
-          "dias": "1–2 dias",
-          "texto": "Copie kit/site para uma pasta sua, apague as cópias erro-*.html, troque a foto (clipe.sh nos dois formatos), refaça os quadros, reescreva os textos do index.html só com fatos do seu produto e rode o portão de texto da aula 6 e o portao.sh.",
-          "pronto": "O portão de texto responde <code>texto limpo</code> e o portao.sh responde <code>PORTÃO: 4/4 OK</code> com <code>saída: 0</code>."
-        },
-        {
-          "id": "e3",
-          "titulo": "E3 · No ar",
-          "min": "15 min",
-          "texto": "Publique pelo bloco \"publicar a pasta no GitHub Pages\" e rode o verificador com a sua URL.",
-          "pronto": "<code>curl -s -o /dev/null -w \"%{http_code}\" [sua URL]</code> responde <code>200</code> e o verificador responde <code>OK: 3 de 3 posições</code> com <code>saída: 0</code>."
-        }
-      ]
-    },
-    {
-      "tipo": "gerador",
-      "titulo": "Gere o seu plano com datas",
-      "sub": "Escolha a data de início e quanto tempo você tem por semana.",
-      "curso": "Sites cinematográficos",
-      "horas_padrao": 4,
-      "degraus": [
-        {
-          "titulo": "Aula 1 · Quando vale o peso",
-          "aula": "peso"
-        },
-        {
-          "titulo": "Aula 2 · Do vídeo aos quadros",
-          "aula": "quadros"
-        },
-        {
-          "titulo": "Aula 3 · Rolagem e skill",
-          "aula": "rolagem"
-        },
-        {
-          "titulo": "Aula 4 · Three.js sem travar",
-          "aula": "three"
-        },
-        {
-          "titulo": "Aula 5 · Filme da marca",
-          "aula": "filmarca"
-        },
-        {
-          "titulo": "Aula 6 · Fundo vivo",
-          "aula": "fundo-vivo"
-        },
-        {
-          "titulo": "Aula 7 · Celular e reduzir movimento",
-          "aula": "celular"
-        },
-        {
-          "titulo": "Aula 8 · Seu site publicado",
-          "aula": "seu-site"
-        }
-      ],
-      "txt": {
-        "titulo": "Plano — Sites cinematográficos",
-        "inicio": "Início",
-        "ritmo": "Ritmo",
-        "termino": "Término previsto",
-        "ate": "até",
-        "pronto": "pronto quando",
-        "semanas": "semanas",
-        "travou": "## O que travou e a regra que criei",
-        "h": "h por semana",
-        "exs": "exercícios"
-      }
-    },
-    {
-      "tipo": "quiz",
-      "titulo": "Teste da aula",
-      "sub": "A explicação aparece depois da sua resposta.",
-      "perguntas": [
-        {
-          "p": "O portao.sh deu \"PORTÃO: 3/4 FALHOU\" com \"1 peso: FALHA\". O que fazer primeiro?",
-          "opcoes": [
-            "Publicar assim mesmo e corrigir o peso depois que a página estiver no ar.",
-            "Aumentar o ORCAMENTO até passar.",
-            "Ver qual visitante passou do teto e refazer os quadros dele mais leves.",
-            "Apagar o filme vertical."
-          ],
-          "certa": 2,
-          "explica": "O portão diz qual conferência falhou e a linha ACIMA diz quem pesa. Subir o teto esconde o problema; apagar o vertical piora o celular.",
-          "ref": "codigo"
-        },
-        {
-          "p": "Por que rodar o verificador também contra a URL pública?",
-          "opcoes": [
-            "Porque no ar o caminho dos arquivos, a pasta do repositório e o servidor são outros, e só o teste lá prova que a página funciona para quem visita.",
-            "Porque o verificador local não abre canvas.",
-            "Porque o GitHub Pages exige.",
-            "Porque a URL pública é mais rápida."
-          ],
-          "certa": 0,
-          "explica": "Um quadro com nome errado no servidor, uma pasta que não subiu, um caminho absoluto: tudo isso passa local e quebra no ar. O mesmo verificador, a outra URL.",
-          "ref": "codigo"
-        },
-        {
-          "p": "Que texto vai no index.html da sua página?",
-          "opcoes": [
-            "O roteiro do filme, para explicar o que a câmera faz.",
-            "Um depoimento de cliente escrito por você, para dar confiança a quem visita.",
-            "Números de mercado que o agente encontrar.",
-            "Só fatos do seu produto, curtos, que digam o que a imagem não diz."
-          ],
-          "certa": 3,
-          "explica": "O portão de texto reprova roteiro de câmera; depoimento inventado e número sem fonte não entram em lugar nenhum. O texto vende com o que é verdade.",
-          "ref": "pratica"
-        },
-        {
-          "p": "Qual destes NÃO é uma das quatro conferências do portao.sh?",
-          "opcoes": [
-            "Peso por visitante.",
-            "Rolagem no computador em 0, 50 e 100%.",
-            "Nota de Core Web Vitals.",
-            "Reduzir movimento."
-          ],
-          "certa": 2,
-          "explica": "As quatro são peso, computador, celular e reduzir movimento. Core Web Vitals é da Formação inemaSEO.",
-          "ref": "codigo"
-        }
-      ]
-    },
-    {
-      "tipo": "resumo",
-      "titulo": "Em três frases",
-      "itens": [
-        {
-          "t": "Modelo",
-          "texto": "Parta do kit; troque foto, quadros e texto."
-        },
-        {
-          "t": "Portão",
-          "texto": "Peso, computador, celular e reduzir: 4/4 antes de publicar."
-        },
-        {
-          "t": "No ar",
-          "texto": "GitHub Pages e o mesmo verificador na URL pública."
-        }
-      ]
-    },
-    {
-      "tipo": "links",
-      "titulo": "Fim da Formação Cinema com IA: os 6 cursos",
-      "links": [
-        {
-          "t": "Curso 0 · Direção: pensar como diretor antes de gerar",
-          "href": "https://inematds.github.io/formacao-cinema-ia-direcao-v72/es/",
-          "icone": "video"
-        },
-        {
-          "t": "Curso 1 · Geração: imagem e vídeo com IA em out/2026",
-          "href": "https://inematds.github.io/formacao-cinema-ia-geracao-v72/es/",
-          "icone": "video"
-        },
-        {
-          "t": "Curso 2 · Produção: do roteiro ao filme pronto",
-          "href": "https://inematds.github.io/formacao-cinema-ia-producao-v72/es/",
-          "icone": "video"
-        },
-        {
-          "t": "Curso 3 · Motion por código com agente",
-          "href": "https://inematds.github.io/formacao-cinema-ia-motion-v72/es/",
-          "icone": "terminal"
-        },
-        {
-          "t": "Curso 4 · A fábrica de vídeo com agentes",
-          "href": "https://inematds.github.io/formacao-cinema-ia-fabrica-v72/es/",
-          "icone": "robo"
-        },
-        {
-          "t": "Curso 5 · Sites cinematográficos (este curso)",
-          "href": "https://inematds.github.io/formacao-cinema-ia-sites-v72/es/",
-          "icone": "camadas"
-        },
-        {
-          "t": "Área Vídeos do INEMA",
-          "href": "https://eventos.inema.pro/videos/",
-          "icone": "seta"
-        }
-      ]
+     "rot": "Archivo · kit/scripts/portao.sh",
+     "icone": "arquivo",
+     "conteudo": "#!/usr/bin/env bash\n# portao.sh — o portão final da página: 4 conferências, uma por vez, sem modelo e sem serviço pago.\n#   1. peso       visitante mais pesado ≤ ORCAMENTO MB (padrão 6) e primeira pintura ≤ 0,5 MB\n#   2. computador 1366×768: rolagem em 0 %, 50 % e 100 % com o quadro certo e tela pintada\n#   3. celular    390×844 em pé: filme vertical (frames-v/), sem transbordo\n#   4. reduzir    com \"reduzir movimento\": o filme fica parado\n# Uso: bash portao.sh <pasta-do-site>          (ORCAMENTO=8 bash portao.sh … muda o teto)\nset -uo pipefail\nK=$(cd \"$(dirname \"$0\")/..\" && pwd)\nSITE=$(cd \"$1\" && pwd)\nT=$(mktemp -d); trap 'kill $S 2>/dev/null; rm -rf \"$T\"' EXIT\nnode \"$K/scripts/servir.mjs\" \"$SITE\" > \"$T/url\" & S=$!\nuntil U=$(cat \"$T/url\" 2>/dev/null) && [ -n \"$U\" ] && curl -s -o /dev/null \"$U\"; do sleep 0.3; done\nok=0\npython3 \"$K/scripts/peso.py\" \"$SITE\" --orcamento \"${ORCAMENTO:-6}\" --inicial 0.5 > \"$T/1\" && ok=$((ok+1)) && echo \"1 peso: OK\" || { echo \"1 peso: FALHA\"; grep -E \"ACIMA\" \"$T/1\"; }\nfor n in \"2 computador:\" \"3 celular:--celular\" \"4 reduzir:--reduzir\"; do\n  rot=${n%%:*}; op=${n#*:}\n  node \"$K/scripts/verificar.mjs\" \"$U\" $op > \"$T/v\" && ok=$((ok+1)) && echo \"$rot: OK\" || { echo \"$rot: FALHA\"; grep \"^FALHA\" \"$T/v\"; }\ndone\necho \"PORTÃO: $ok/4 $([ $ok -eq 4 ] && echo OK || echo FALHOU)\"\n[ $ok -eq 4 ]"
     }
-  ]
+   ],
+   "saida": {
+    "selo": "real",
+    "abas": [
+     {
+      "rot": "Salida capturada (19/10/2026)",
+      "html": "<pre>h.mp4: 6,0 s · 24 fps · 1920×1080\nv.mp4: 6,0 s · 24 fps · 1080×1920\nQUADROS: 144 · 1024×576 · 2,2 MB · 24 fps\nQUADROS: 144 · 600×1066 · 3,5 MB · 24 fps\n1 peso: OK\n2 computador: OK\n3 celular: OK\n4 reduzir: OK\nPORTÃO: 4/4 OK\nsaída: 0</pre><p>La puerta de control ejecuta las cuatro revisiones una por vez y sale con 0 solo si las cuatro pasan.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Publicar y verificar en línea",
+   "sub": "Un repositorio público con la página en la raíz, GitHub Pages en la rama main. Después, el verificador contra la URL pública.",
+   "blocos": [
+    {
+     "rot": "Una vez · publicar la carpeta en GitHub Pages",
+     "icone": "git",
+     "conteudo": "cd <carpeta-de-tu-sitio>\ngit init -b main && git add . && git commit -m \"mi página con película en el scroll\"\ngh repo create <tu-usuario>/<nombre-del-repo> --public --source . --push\ngh api -X POST repos/<tu-usuario>/<nombre-del-repo>/pages -f 'source[branch]=main' -f 'source[path]=/'"
+    },
+    {
+     "rot": "Terminal · verificar una página publicada",
+     "icone": "terminal",
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://inematds.github.io/formacao-cinema-ia-sites-v72/kit/site/\nnode \"$K/scripts/verificar.mjs\" https://inematds.github.io/formacao-cinema-ia-sites-v72/kit/site/; echo \"saída: $?\""
+    }
+   ],
+   "saida": {
+    "selo": "real",
+    "abas": [
+     {
+      "rot": "Salida capturada (19/10/2026)",
+      "html": "<pre>(provisório: capturado depois da publicação)</pre><p>Esta é a página do kit publicada junto com o curso. Rode o mesmo bloco com a URL da sua página, que costuma ficar em https://[seu-usuario].github.io/[nome-do-repo]/ alguns minutos depois do push.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "pratica",
+   "titulo": "Práctica",
+   "sub": "Tu página, del modelo al aire.",
+   "exercicios": [
+    {
+     "id": "e1",
+     "titulo": "E1 · Puerta de control en el ensayo",
+     "min": "10 min",
+     "texto": "Ejecuta \"montar la página y pasar la puerta de control\".",
+     "pronto": "<code>PORTÃO: 4/4 OK</code> y <code>saída: 0</code>."
+    },
+    {
+     "id": "e2",
+     "titulo": "E2 · Tu página",
+     "min": "60 min",
+     "dias": "1–2 días",
+     "texto": "Copia kit/site a una carpeta tuya, borra las copias erro-*.html, cambia la foto (clipe.sh en los dos formatos), rehaz los cuadros, reescribe los textos del index.html solo con hechos de tu producto y ejecuta la puerta de texto de la clase 6 y el portao.sh.",
+     "pronto": "La puerta de texto responde <code>texto limpo</code> y el portao.sh responde <code>PORTÃO: 4/4 OK</code> con <code>saída: 0</code>."
+    },
+    {
+     "id": "e3",
+     "titulo": "E3 · En línea",
+     "min": "15 min",
+     "texto": "Publica con el bloque \"publicar la carpeta en GitHub Pages\" y ejecuta el verificador con tu URL.",
+     "pronto": "<code>curl -s -o /dev/null -w \"%{http_code}\" [tu URL]</code> responde <code>200</code> y el verificador responde <code>OK: 3 de 3 posições</code> con <code>saída: 0</code>."
+    }
+   ]
+  },
+  {
+   "tipo": "gerador",
+   "titulo": "Genera tu plan con fechas",
+   "sub": "Elige la fecha de inicio y cuánto tiempo tienes por semana.",
+   "curso": "Sitios cinematográficos",
+   "horas_padrao": 4,
+   "degraus": [
+    {
+     "titulo": "Clase 1 · Cuándo vale el peso",
+     "aula": "peso"
+    },
+    {
+     "titulo": "Clase 2 · Del video a los cuadros",
+     "aula": "quadros"
+    },
+    {
+     "titulo": "Clase 3 · Scroll y skill",
+     "aula": "rolagem"
+    },
+    {
+     "titulo": "Clase 4 · Three.js sin trabarse",
+     "aula": "three"
+    },
+    {
+     "titulo": "Clase 5 · Película de la marca",
+     "aula": "filmarca"
+    },
+    {
+     "titulo": "Clase 6 · Fondo vivo",
+     "aula": "fundo-vivo"
+    },
+    {
+     "titulo": "Clase 7 · Celular y reducir movimiento",
+     "aula": "celular"
+    },
+    {
+     "titulo": "Clase 8 · Tu sitio publicado",
+     "aula": "seu-site"
+    }
+   ],
+   "txt": {
+    "titulo": "Plan — Sitios cinematográficos",
+    "inicio": "Inicio",
+    "ritmo": "Ritmo",
+    "termino": "Fin previsto",
+    "ate": "hasta",
+    "pronto": "listo cuando",
+    "semanas": "semanas",
+    "travou": "## Lo que se trabó y la regla que creé",
+    "h": "h por semana",
+    "exs": "ejercicios"
+   }
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Prueba de la clase",
+   "sub": "La explicación aparece después de tu respuesta.",
+   "perguntas": [
+    {
+     "p": "El portao.sh dio \"PORTÃO: 3/4 FALHOU\" con \"1 peso: FALHA\". ¿Qué haces primero?",
+     "opcoes": [
+      "Publicar de todos modos y corregir el peso cuando la página ya esté en línea.",
+      "Subir el ORCAMENTO hasta que pase.",
+      "Ver qué visitante pasó del tope y rehacer sus cuadros más livianos.",
+      "Borrar la película vertical."
+     ],
+     "certa": 2,
+     "explica": "La puerta de control dice qué verificación falló y la línea de ARRIBA dice quién pesa. Subir el tope esconde el problema; borrar la vertical empeora el celular.",
+     "ref": "codigo"
+    },
+    {
+     "p": "¿Por qué ejecutar el verificador también contra la URL pública?",
+     "opcoes": [
+      "Porque en línea la ruta de los archivos, la carpeta del repositorio y el servidor son otros, y solo la prueba allí demuestra que la página funciona para quien la visita.",
+      "Porque el verificador local no abre canvas.",
+      "Porque GitHub Pages lo exige.",
+      "Porque la URL pública es más rápida."
+     ],
+     "certa": 0,
+     "explica": "Un cuadro con nombre equivocado en el servidor, una carpeta que no se subió, una ruta absoluta: todo eso pasa en local y se rompe en línea. El mismo verificador, otra URL.",
+     "ref": "codigo"
+    },
+    {
+     "p": "¿Qué texto va en el index.html de tu página?",
+     "opcoes": [
+      "El guion de la película, para explicar lo que hace la cámara.",
+      "Un testimonio de cliente escrito por ti, para dar confianza a quien visita.",
+      "Cifras de mercado que el agente encuentre.",
+      "Solo hechos de tu producto, cortos, que digan lo que la imagen no dice."
+     ],
+     "certa": 3,
+     "explica": "La puerta de texto reprueba guion de cámara; testimonio inventado y cifra sin fuente no entran en ningún lugar. El texto vende con lo que es verdad.",
+     "ref": "pratica"
+    },
+    {
+     "p": "¿Cuál de estas NO es una de las cuatro verificaciones del portao.sh?",
+     "opcoes": [
+      "Peso por visitante.",
+      "Scroll en la computadora en 0, 50 y 100%.",
+      "Nota de Core Web Vitals.",
+      "Reducir movimiento."
+     ],
+     "certa": 2,
+     "explica": "Las cuatro son peso, computadora, celular y reducir movimiento. Core Web Vitals es de la Formación inemaSEO.",
+     "ref": "codigo"
+    }
+   ]
+  },
+  {
+   "tipo": "resumo",
+   "titulo": "En tres frases",
+   "itens": [
+    {
+     "t": "Modelo",
+     "texto": "Parte del kit; cambia foto, cuadros y texto."
+    },
+    {
+     "t": "Puerta de control",
+     "texto": "Peso, computador, celular y reducir: 4/4 antes de publicar."
+    },
+    {
+     "t": "En línea",
+     "texto": "GitHub Pages y el mismo verificador en la URL pública."
+    }
+   ]
+  },
+  {
+   "tipo": "links",
+   "titulo": "Fin de la Formación Cinema con IA: los 6 cursos",
+   "links": [
+    {
+     "t": "Curso 0 · Dirección: piensa como director antes de generar",
+     "href": "https://inematds.github.io/formacao-cinema-ia-direcao-v72/es/",
+     "icone": "video"
+    },
+    {
+     "t": "Curso 1 · Generación: imagen y video con IA en oct/2026",
+     "href": "https://inematds.github.io/formacao-cinema-ia-geracao-v72/es/",
+     "icone": "video"
+    },
+    {
+     "t": "Curso 2 · Producción: del guion a la película terminada",
+     "href": "https://inematds.github.io/formacao-cinema-ia-producao-v72/es/",
+     "icone": "video"
+    },
+    {
+     "t": "Curso 3 · Motion por código con agente",
+     "href": "https://inematds.github.io/formacao-cinema-ia-motion-v72/es/",
+     "icone": "terminal"
+    },
+    {
+     "t": "Curso 4 · La fábrica de video con agentes",
+     "href": "https://inematds.github.io/formacao-cinema-ia-fabrica-v72/es/",
+     "icone": "robo"
+    },
+    {
+     "t": "Curso 5 · Sitios cinematográficos (este curso)",
+     "href": "https://inematds.github.io/formacao-cinema-ia-sites-v72/es/",
+     "icone": "camadas"
+    },
+    {
+     "t": "Área Vídeos de INEMA",
+     "href": "https://eventos.inema.pro/videos/",
+     "icone": "seta"
+    }
+   ]
+  }
+ ]
 }
